@@ -1,5 +1,12 @@
 **Name : Sindhuja Thoutula**
-**Class ID : "43" **
+
+**Class ID : "43"**
+
+**Member 2 : Ratnavalli Avasarala**
+
+**Class ID : "2"**
+
+Github url : https://github.com/ratnavalli24/icp--4
 
 
 **ICP-4 THROUGH "ANDROID STUDIO" **
@@ -7,7 +14,7 @@
 
 **1.Change the login username and password validation to your name and password**
 
-###  Step 1 : After downloading the android studio, the login activity is performed in android studio through the below mentioned code and then the output is displayed through the android device connected.
+
 
 **CODE FOR LOGIN ACTIVITY : **
 
