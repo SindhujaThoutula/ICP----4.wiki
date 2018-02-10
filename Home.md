@@ -6,7 +6,7 @@
 
 **Class ID : "2"**
 
-Github url : https://github.com/ratnavalli24/icp--4
+**Github url :** https://github.com/ratnavalli24/icp--4
 
 
 **ICP-4 THROUGH "ANDROID STUDIO" **
